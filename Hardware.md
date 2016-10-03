@@ -10,9 +10,10 @@ DS18B20 sensor is a numeric sensor. It work on 1-wire bus.
 ### Configuration on Rasperry Pi
 
 Add these lines into **/etc/modules** file
+
 `File : /etc/modules
-`w1-gpio
-`w1-therm
+w1-gpio
+w1-therm
 `
 
 ## DHT11
